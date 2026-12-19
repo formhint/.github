@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://formhint.com/"><img src="https://formhint.com/og.png" width="640" alt="formhint: free address autocomplete for checkout forms, in more than 200 countries"></a>
+  <a href="https://formhint.com/"><img src="https://formhint.com/og.png?v=2" width="640" alt="formhint: free address autocomplete for checkout forms, in more than 200 countries"></a>
 </p>
 
 # formhint
